@@ -1,0 +1,20 @@
+{
+  "name": "restaurant-qr-ordering",
+  "version": "1.0.0",
+  "description": "QR table ordering system with customer, kitchen and owner screens",
+  "type": "module",
+  "main": "server/server.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning server/server.js",
+    "dev": "node --no-warnings=ExperimentalWarning --watch server/server.js",
+    "reset": "rm -rf data && echo 'Database removed. It will be re-seeded on next start.'"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.4"
+  }
+}

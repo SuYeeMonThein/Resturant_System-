@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{name}</title>
+  <link rel="icon" href="/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="login-wrap">
+    <div class="card login-card">
+      <div class="login-mark"><i data-icon="store" data-size="22"></i></div>
+      <h1 id="rname">Restaurant</h1>
+      <p class="sub">Guests: please scan the QR code on your table to view the menu and order.</p>
+      <div class="stack">
+        <a class="btn lg block" href="/kitchen"><i data-icon="chef"></i>Kitchen display</a>
+        <a class="btn dark lg block" href="/owner"><i data-icon="dashboard"></i>Owner dashboard</a>
+      </div>
+    </div>
+  </div>
+  <script src="/js/icons.js"></script>
+  <script src="/js/common.js"></script>
+  <script>loadSettings().then((s) => { document.getElementById('rname').textContent = s.restaurant_name; }).catch(() => {});</script>
+</body>
+</html>

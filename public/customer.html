@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>{name} – Menu</title>
+  <link rel="icon" href="/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="c-header">
+    <div class="c-header-inner">
+      <div class="c-logo" id="logo"><i data-icon="utensils" data-size="20"></i></div>
+      <div style="flex:1;min-width:0">
+        <div class="c-name" id="rname">…</div>
+        <div class="c-meta"><span class="table-chip" id="table-chip"></span><span id="hours"></span></div>
+      </div>
+      <button class="btn sm" id="lang-btn" aria-label="Change language"></button>
+    </div>
+  </header>
+
+  <div id="error-screen" class="hidden error-screen">
+    <div>
+      <div class="empty-ic" style="width:56px;height:56px;border-radius:14px;background:var(--danger-soft);color:var(--danger);display:grid;place-items:center;margin:0 auto 1rem"><i data-icon="alert" data-size="24"></i></div>
+      <h2 id="error-msg" style="max-width:340px"></h2>
+    </div>
+  </div>
+
+  <main id="app" class="hidden">
+    <div class="c-sticky">
+      <div class="c-sticky-inner" id="sticky-inner">
+        <div class="seg" role="tablist">
+          <button class="active" data-view="menu"><i data-icon="book" data-size="16"></i><span data-i18n="menu"></span></button>
+          <button data-view="orders"><i data-icon="receipt" data-size="16"></i><span data-i18n="myOrders"></span><span class="count-pill hidden" id="orders-count"></span></button>
+        </div>
+        <div class="c-search input-icon" id="search-wrap"><i data-icon="search" data-size="16"></i><input type="search" id="search" autocomplete="off"></div>
+        <div class="utabs" id="cat-tabs"></div>
+      </div>
+    </div>
+
+    <section id="view-menu" class="menu-wrap"></section>
+
+    <section id="view-orders" class="hidden c-orders">
+      <div id="bill-summary"></div>
+      <div class="service-row">
+        <button class="service-btn" id="btn-waiter"><span class="sb-ic"><i data-icon="concierge" data-size="18"></i></span><span><span class="lbl"></span><span class="sb-sub"></span></span></button>
+        <button class="service-btn" id="btn-bill"><span class="sb-ic"><i data-icon="receipt" data-size="18"></i></span><span><span class="lbl"></span><span class="sb-sub"></span></span></button>
+      </div>
+      <div id="orders-list"></div>
+    </section>
+  </main>
+
+  <div class="cart-bar hidden" id="cart-bar">
+    <button class="btn primary" id="cart-btn">
+      <span class="row"><span class="qty" id="cart-qty">0</span><span data-i18n="viewCart"></span></span>
+      <span class="num" id="cart-total"></span>
+    </button>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/icons.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/customer.js"></script>
+</body>
+</html>

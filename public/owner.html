@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Owner – {name}</title>
+  <link rel="icon" href="/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div id="login" class="login-wrap hidden">
+    <div class="card login-card">
+      <div class="login-mark"><i data-icon="store" data-size="22"></i></div>
+      <h1>Owner dashboard</h1>
+      <p class="sub">Sign in to manage your restaurant</p>
+      <form id="login-form" class="stack">
+        <label class="field"><span>Password</span><input type="password" id="pw" autocomplete="current-password" required></label>
+        <button class="btn dark lg block" type="submit">Sign in</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="screen" class="hidden">
+    <aside class="o-side">
+      <div class="o-brand"><span class="mk brand-mark"></span><span class="nm brand-name"></span></div>
+      <nav>
+        <button data-nav="overview"><i data-icon="dashboard"></i>Overview</button>
+        <button data-nav="menu"><i data-icon="book"></i>Menu</button>
+        <button data-nav="billing"><i data-icon="card"></i>Billing<span class="count-pill bill-count hidden"></span></button>
+        <button data-nav="history"><i data-icon="chart"></i>Reports</button>
+        <button data-nav="settings"><i data-icon="settings"></i>Settings</button>
+      </nav>
+      <div class="side-foot">
+        <nav>
+          <button class="bell-open"><i data-icon="bell"></i>Notifications<span class="count-pill bell-count hidden"></span></button>
+          <button class="logout"><i data-icon="logout"></i>Sign out</button>
+        </nav>
+      </div>
+    </aside>
+
+    <header class="o-mobile-top">
+      <div class="o-brand" style="flex:1"><span class="mk brand-mark"></span><span class="nm brand-name"></span></div>
+      <button class="btn ghost icon bell-btn bell-open" aria-label="Notifications"><i data-icon="bell"></i><span class="count-pill bell-count hidden"></span></button>
+      <button class="btn ghost icon logout" aria-label="Sign out"><i data-icon="logout"></i></button>
+    </header>
+
+    <main class="o-main"><div class="o-content" id="view"></div></main>
+
+    <nav class="bottom-nav">
+      <button data-nav="overview"><i data-icon="dashboard" data-size="20"></i>Overview</button>
+      <button data-nav="menu"><i data-icon="book" data-size="20"></i>Menu</button>
+      <button data-nav="billing"><i data-icon="card" data-size="20"></i>Billing<span class="count-pill nav-badge bill-count hidden"></span></button>
+      <button data-nav="history"><i data-icon="chart" data-size="20"></i>Reports</button>
+      <button data-nav="settings"><i data-icon="settings" data-size="20"></i>Settings</button>
+    </nav>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/icons.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/owner.js"></script>
+</body>
+</html>
