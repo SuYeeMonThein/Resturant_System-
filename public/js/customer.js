@@ -46,7 +46,7 @@ const I18N = {
   },
 };
 const CATEGORY_LOCAL = { Rice: 'ข้าว', Noodles: 'เส้น', Drinks: 'เครื่องดื่ม', Desserts: 'ของหวาน', Appetizers: 'ของทานเล่น', Soup: 'ซุป', Salad: 'ยำ/สลัด' };
-const CATEGORY_ORDER = ['Appetizers', 'Rice', 'Noodles', 'Soup', 'Salad', 'Drinks', 'Desserts'];
+const CATEGORY_ORDER = ['Starters', 'Appetizers', 'Soups & Salads', 'Rice', 'Noodles', 'Soup', 'Salad', 'Drinks', 'Desserts'];
 
 const tableNumber = Number(location.pathname.split('/').pop());
 const tableToken = new URLSearchParams(location.search).get('t') || '';

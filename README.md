@@ -35,7 +35,7 @@ Owner:    http://192.168.1.20:3000/owner     (default password admin123)
 * Phones and tablets must be on the **same Wi-Fi** as the computer running the server, and must use the **Network** address, not `localhost`.
 * Change the port with `PORT=8080 npm start`.
 * `npm run dev` restarts the server automatically when you edit code.
-* `npm run reset` deletes the database. It is re-seeded with 7 tables and 11 sample meals on the next start. **This erases all orders.**
+* `npm run reset` deletes the database. It is re-seeded with 7 tables and 31 sample meals on the next start. **This erases all orders.**
 * Data is stored in `data/restaurant.db`, and uploaded photos in `data/uploads/`. Back up the `data/` folder to keep your history.
 
 **Change the default PIN and password right away** in Owner → Settings → Security.
@@ -123,7 +123,7 @@ public/
   qr-print.html                   Printable QR sheet
   js/common.js                    Shared helpers (API, money, modals, sound, printing)
   css/style.css                   Mobile-first styles
-  img/meals/*.svg                 Placeholder photos for the sample meals
+  img/meals/*.svg                 Placeholder photos for the 31 sample meals
 data/            Created at runtime: restaurant.db + uploads/
 ```
 
